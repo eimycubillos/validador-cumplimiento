@@ -1,0 +1,601 @@
+empresa_id,razon_social,regional,horas_meta
+EMP-0000,"González, Villamizar and Vargas",Norte,80
+EMP-0001,Galvis Ltd,Oriente,120
+EMP-0002,"Galindo, García and Salazar",Oriente,80
+EMP-0003,López and Sons,Sur,40
+EMP-0004,"Agudelo, Londoño and Becerra",Sur,120
+EMP-0005,"Vásquez, Torres and Fernández",Occidente,80
+EMP-0006,Uribe and Sons,Norte,60
+EMP-0007,"Salazar, Castro and Rojas",Oriente,80
+EMP-0008,López-Rivera,Centro,120
+EMP-0009,Sanabria-Agudelo,Norte,120
+EMP-0010,Ariza PLC,Sur,120
+EMP-0011,Cardozo Group,Occidente,60
+EMP-0012,Caicedo Ltd,Oriente,120
+EMP-0013,"Rivas, Morales and Ramírez",Oriente,60
+EMP-0014,Gómez and Sons,Oriente,80
+EMP-0015,Bustamante-Ordóñez,Oriente,80
+EMP-0016,Rivera Group,Sur,40
+EMP-0017,"Palacio, Pérez and Mosquera",Norte,60
+EMP-0018,"Ortiz, Cuesta and Jaimes",Occidente,40
+EMP-0019,"Acevedo, Lozano and Vargas",Sur,40
+EMP-0020,Rivera-Villamil,Sur,60
+EMP-0021,"Pacheco, Torres and Valencia",Centro,60
+EMP-0022,Torres Inc,Norte,40
+EMP-0023,Castillo-Martínez,Occidente,60
+EMP-0024,"Pardo, Álvarez and Hoyos",Oriente,80
+EMP-0025,Loaiza-Franco,Oriente,40
+EMP-0026,Ortiz and Sons,Sur,60
+EMP-0027,"Londoño, Muñoz and Orozco",Occidente,60
+EMP-0028,"Castillo, Torres and Bolívar",Sur,80
+EMP-0029,"Rincón, Tovar and Prieto",Sur,60
+EMP-0030,Pineda Ltd,Sur,80
+EMP-0031,Hurtado-Flórez,Centro,60
+EMP-0032,"Orjuela, Contreras and Domínguez",Norte,60
+EMP-0033,Duarte Inc,Sur,60
+EMP-0034,"Loaiza, Espinosa and Solano",Occidente,40
+EMP-0035,González-Mejía,Norte,80
+EMP-0036,Rodríguez-Camargo,Occidente,40
+EMP-0037,"Ortiz, Sierra and Díaz",Occidente,60
+EMP-0038,Polo LLC,Centro,120
+EMP-0039,"Palacios, Ramírez and Arias",Oriente,120
+EMP-0040,Montoya PLC,Norte,80
+EMP-0041,Carvajal Group,Oriente,120
+EMP-0042,González LLC,Oriente,120
+EMP-0043,Moreno-Moreno,Centro,60
+EMP-0044,"Erazo, García and Reyes",Norte,120
+EMP-0045,Mantilla PLC,Occidente,60
+EMP-0046,Hernández Group,Sur,60
+EMP-0047,"Pérez, Silva and Calderón",Occidente,80
+EMP-0048,Oviedo Ltd,Oriente,120
+EMP-0049,"Ramírez, Álvarez and Barragán",Oriente,120
+EMP-0050,"Arias, Maldonado and Cárdenas",Oriente,60
+EMP-0051,Torres LLC,Norte,80
+EMP-0052,Fernández and Sons,Centro,40
+EMP-0053,"Torres, García and Barrera",Sur,120
+EMP-0054,Martínez Inc,Sur,80
+EMP-0055,García-Moreno,Norte,80
+EMP-0056,"Reyes, Montoya and Vanegas",Sur,120
+EMP-0057,"Escobar, Vargas and Ortega",Norte,80
+EMP-0058,Ramírez-López,Oriente,40
+EMP-0059,Mosquera-Peña,Oriente,60
+EMP-0060,"Martínez, Arango and Jaimes",Occidente,40
+EMP-0061,Castillo LLC,Oriente,80
+EMP-0062,Vargas and Sons,Centro,40
+EMP-0063,"Cardona, Salazar and Castro",Occidente,40
+EMP-0064,Pulido Inc,Sur,80
+EMP-0065,Montes-Ordóñez,Centro,80
+EMP-0066,Martínez PLC,Occidente,80
+EMP-0067,Tamayo and Sons,Centro,120
+EMP-0068,Parra Group,Norte,120
+EMP-0069,Leal Inc,Sur,40
+EMP-0070,Rivera Group,Oriente,120
+EMP-0071,Carmona-Serna,Norte,80
+EMP-0072,Salazar-Yepes,Sur,80
+EMP-0073,"Durán, Reyes and Díaz",Norte,40
+EMP-0074,Tamayo PLC,Oriente,80
+EMP-0075,"Ríos, Cano and Martínez",Sur,80
+EMP-0076,"Acosta, Villegas and Contreras",Centro,80
+EMP-0077,Salamanca Inc,Centro,40
+EMP-0078,García Inc,Sur,80
+EMP-0079,"Prieto, Parra and Ibarra",Oriente,120
+EMP-0080,"Vargas, Hurtado and Beltrán",Occidente,80
+EMP-0081,Navarro-Ospina,Sur,40
+EMP-0082,Betancur-Ramírez,Norte,120
+EMP-0083,"Álvarez, Ortiz and Hernández",Occidente,120
+EMP-0084,"Suárez, Ruiz and Espinosa",Oriente,40
+EMP-0085,Rodríguez PLC,Oriente,120
+EMP-0086,"Orjuela, García and Rojas",Norte,60
+EMP-0087,Hernández-Romero,Centro,80
+EMP-0088,Cuéllar LLC,Oriente,60
+EMP-0089,Sánchez-Palacio,Occidente,120
+EMP-0090,"Suárez, Castrillón and Arévalo",Sur,120
+EMP-0091,"Rodríguez, Ayala and Suárez",Occidente,120
+EMP-0092,"López, Monsalve and Ortiz",Occidente,120
+EMP-0093,Villamizar and Sons,Centro,120
+EMP-0094,Castro-Rojas,Occidente,40
+EMP-0095,Ramírez-Acevedo,Centro,60
+EMP-0096,Mora-Vargas,Centro,80
+EMP-0097,López Group,Oriente,80
+EMP-0098,Gómez-Quintero,Oriente,40
+EMP-0099,Henao LLC,Norte,40
+EMP-0100,Mena PLC,Occidente,80
+EMP-0101,"Osorio, Rodríguez and García",Norte,80
+EMP-0102,"Rentería, Vásquez and Palacio",Occidente,40
+EMP-0103,"Cortés, Osorio and Gómez",Norte,40
+EMP-0104,Maldonado-Rosero,Oriente,40
+EMP-0105,Maldonado and Sons,Oriente,80
+EMP-0106,"Vargas, López and Patiño",Oriente,40
+EMP-0107,Quiroz-Zambrano,Oriente,80
+EMP-0108,Leal and Sons,Sur,60
+EMP-0109,Rodríguez-Galvis,Oriente,60
+EMP-0110,Ocampo-Peña,Centro,80
+EMP-0111,"Alvarado, Arrieta and Ortiz",Oriente,80
+EMP-0112,"González, Bohórquez and Andrade",Sur,80
+EMP-0113,Ramírez Group,Sur,120
+EMP-0114,Suárez-Rosero,Sur,120
+EMP-0115,Torres Ltd,Sur,120
+EMP-0116,Castillo LLC,Norte,80
+EMP-0117,Parada LLC,Norte,60
+EMP-0118,Bedoya-Castillo,Centro,40
+EMP-0119,"Valencia, Gómez and Monsalve",Norte,80
+EMP-0120,Díaz-Burgos,Sur,40
+EMP-0121,Gómez-Hurtado,Oriente,120
+EMP-0122,Padilla-Álvarez,Oriente,120
+EMP-0123,"Bustamante, González and Maldonado",Sur,40
+EMP-0124,Muñoz Ltd,Occidente,120
+EMP-0125,Rodríguez-Velandia,Sur,40
+EMP-0126,"Pacheco, Ballesteros and Daza",Norte,80
+EMP-0127,Morales Inc,Oriente,40
+EMP-0128,"Cáceres, Trujillo and Vergara",Sur,60
+EMP-0129,Pinzón LLC,Oriente,80
+EMP-0130,"Álvarez, Parra and Castillo",Sur,80
+EMP-0131,Cortés-Ramírez,Sur,60
+EMP-0132,"Ballesteros, Buitrago and Pabón",Norte,120
+EMP-0133,"Jaramillo, Parra and Palacio",Sur,120
+EMP-0134,Gutiérrez-Osorio,Oriente,40
+EMP-0135,"Calderón, Ruiz and Marín",Centro,80
+EMP-0136,"Rojas, Ortega and Galeano",Oriente,80
+EMP-0137,"Pérez, García and Molina",Norte,60
+EMP-0138,"Beltrán, López and Cantillo",Centro,80
+EMP-0139,Sandoval and Sons,Sur,120
+EMP-0140,Sánchez Inc,Occidente,120
+EMP-0141,Castrillón PLC,Centro,120
+EMP-0142,Cárdenas Ltd,Centro,80
+EMP-0143,"Ramírez, Benavides and Zapata",Sur,60
+EMP-0144,Sánchez Ltd,Occidente,120
+EMP-0145,Galindo Inc,Occidente,60
+EMP-0146,Torres-Cifuentes,Norte,80
+EMP-0147,"Delgado, Martínez and Vargas",Centro,60
+EMP-0148,Cruz Group,Occidente,60
+EMP-0149,"Contreras, Velásquez and Ruiz",Norte,40
+EMP-0150,Ávila-Pinzón,Occidente,120
+EMP-0151,"Osorio, Fajardo and Marín",Centro,40
+EMP-0152,Sarmiento Group,Occidente,40
+EMP-0153,Muñoz-Vargas,Centro,120
+EMP-0154,"Castro, Castaño and Reyes",Sur,80
+EMP-0155,Castro Inc,Oriente,60
+EMP-0156,"Gutiérrez, Ortiz and Ruiz",Norte,80
+EMP-0157,"García, Sánchez and Flórez",Sur,60
+EMP-0158,Toro Inc,Sur,40
+EMP-0159,Parra-Ríos,Oriente,80
+EMP-0160,Martínez-Roa,Occidente,40
+EMP-0161,Espitia-Orozco,Oriente,80
+EMP-0162,"Rodríguez, Rangel and Escobar",Sur,120
+EMP-0163,Rodríguez-Romero,Sur,120
+EMP-0164,Márquez-Posada,Sur,60
+EMP-0165,Montoya-Galvis,Occidente,120
+EMP-0166,"Burbano, Reyes and Castro",Centro,80
+EMP-0167,Gómez-Quintero,Norte,60
+EMP-0168,"Bautista, Vanegas and Villa",Centro,40
+EMP-0169,Puentes PLC,Norte,60
+EMP-0170,Fajardo PLC,Norte,80
+EMP-0171,"Vergara, García and Osorio",Norte,120
+EMP-0172,Díaz-Muñoz,Oriente,40
+EMP-0173,Rojas-Valencia,Oriente,80
+EMP-0174,Castro-Angarita,Oriente,120
+EMP-0175,Vargas-García,Sur,120
+EMP-0176,Zambrano Inc,Oriente,60
+EMP-0177,Torres-García,Norte,40
+EMP-0178,"Gómez, Gómez and Vargas",Occidente,60
+EMP-0179,Trujillo and Sons,Sur,120
+EMP-0180,Ortega Inc,Occidente,120
+EMP-0181,"Erazo, Restrepo and Muñoz",Norte,80
+EMP-0182,Pérez-Calderón,Sur,40
+EMP-0183,"Pinzón, Castaño and Pérez",Oriente,40
+EMP-0184,González-Rodríguez,Sur,60
+EMP-0185,Escobar-Gamboa,Sur,80
+EMP-0186,Medina-Forero,Norte,40
+EMP-0187,Vega Ltd,Centro,80
+EMP-0188,López LLC,Centro,80
+EMP-0189,"Carvajal, González and Castrillón",Centro,40
+EMP-0190,Romero Group,Oriente,40
+EMP-0191,"Arias, Mora and Herrera",Oriente,60
+EMP-0192,Pinto-López,Oriente,80
+EMP-0193,Acevedo-Salcedo,Centro,120
+EMP-0194,"Sánchez, Díaz and Guzmán",Occidente,60
+EMP-0195,"Ortiz, Montes and Montoya",Norte,60
+EMP-0196,Restrepo-Luna,Centro,120
+EMP-0197,"Ortiz, Melo and Serrano",Norte,60
+EMP-0198,Castro Group,Centro,60
+EMP-0199,Espinosa PLC,Occidente,60
+EMP-0200,"Camacho, Quintero and Zapata",Centro,40
+EMP-0201,Díaz-Rojas,Occidente,60
+EMP-0202,Herrera-Rangel,Sur,80
+EMP-0203,"Cuéllar, Cortés and Delgado",Oriente,120
+EMP-0204,García Ltd,Sur,80
+EMP-0205,Reyes-Uribe,Centro,120
+EMP-0206,"Acosta, Amaya and Cardona",Oriente,80
+EMP-0207,López and Sons,Occidente,40
+EMP-0208,Aguirre-Suárez,Centro,60
+EMP-0209,"Arias, Cortés and Herrera",Oriente,120
+EMP-0210,"Caicedo, Romero and Cárdenas",Centro,40
+EMP-0211,Vargas-González,Oriente,120
+EMP-0212,Ruiz Ltd,Oriente,80
+EMP-0213,"Angarita, Barrios and Ramírez",Sur,60
+EMP-0214,"Ramos, Vanegas and Rendón",Oriente,120
+EMP-0215,"Hurtado, Puentes and Roa",Centro,120
+EMP-0216,Torres-Díaz,Norte,40
+EMP-0217,Toro and Sons,Norte,40
+EMP-0218,Gómez-Martínez,Sur,80
+EMP-0219,Benavides-Hernández,Occidente,120
+EMP-0220,López-Rodríguez,Norte,40
+EMP-0221,Correa-Mendoza,Sur,80
+EMP-0222,Paz LLC,Oriente,40
+EMP-0223,González-Martínez,Centro,80
+EMP-0224,García-Méndez,Oriente,80
+EMP-0225,Sánchez PLC,Centro,40
+EMP-0226,García-Vargas,Occidente,80
+EMP-0227,"Cabrera, Calderón and Mercado",Sur,120
+EMP-0228,Guevara Group,Sur,120
+EMP-0229,Gamboa-Jiménez,Norte,40
+EMP-0230,"Cerón, Suárez and Beltrán",Sur,40
+EMP-0231,"Olaya, López and Castellanos",Occidente,40
+EMP-0232,"Rojas, Durán and Sánchez",Norte,60
+EMP-0233,Caicedo and Sons,Oriente,40
+EMP-0234,Parra Ltd,Sur,120
+EMP-0235,"Correa, Gómez and Gutiérrez",Oriente,120
+EMP-0236,Narváez-Cárdenas,Oriente,120
+EMP-0237,"Moreno, Ortiz and Mercado",Sur,40
+EMP-0238,"Durán, Saavedra and Salazar",Centro,40
+EMP-0239,"Torres, Sánchez and Ortiz",Oriente,120
+EMP-0240,García and Sons,Norte,60
+EMP-0241,Hurtado-Bravo,Sur,80
+EMP-0242,Mendoza-Correa,Norte,120
+EMP-0243,Bermúdez-Valderrama,Oriente,40
+EMP-0244,"Montoya, Mendoza and Carvajal",Oriente,40
+EMP-0245,Galvis-Agudelo,Norte,40
+EMP-0246,López Ltd,Oriente,40
+EMP-0247,"Fernández, Rodríguez and Cabrera",Sur,40
+EMP-0248,Escobar-Castellanos,Oriente,120
+EMP-0249,Correa Ltd,Norte,80
+EMP-0250,Ceballos-Díaz,Norte,120
+EMP-0251,"Mejía, Aguilar and Tamayo",Sur,120
+EMP-0252,Romero-Quintero,Norte,120
+EMP-0253,"López, Pérez and Peña",Centro,40
+EMP-0254,Gutiérrez-Garcés,Oriente,60
+EMP-0255,"Gómez, López and Muñoz",Norte,120
+EMP-0256,Manrique Group,Oriente,40
+EMP-0257,"Luna, Rodríguez and Polo",Norte,40
+EMP-0258,Peña-Díaz,Norte,80
+EMP-0259,Trujillo-Sierra,Sur,120
+EMP-0260,Ochoa-Ramírez,Oriente,120
+EMP-0261,"Hernández, Gutiérrez and Rangel",Norte,120
+EMP-0262,González-Quiroz,Centro,40
+EMP-0263,"Vera, Blanco and Álvarez",Occidente,120
+EMP-0264,Cortés Inc,Occidente,120
+EMP-0265,Ángel Inc,Sur,80
+EMP-0266,Erazo-Jaimes,Sur,120
+EMP-0267,Sierra Ltd,Centro,120
+EMP-0268,Palacios-Castro,Oriente,60
+EMP-0269,Puentes-Vargas,Sur,40
+EMP-0270,"Sánchez, Ramírez and Carvajal",Centro,60
+EMP-0271,"Cuéllar, Alvarado and Castro",Norte,40
+EMP-0272,Herrera-Mesa,Norte,40
+EMP-0273,Fonseca-Gutiérrez,Occidente,40
+EMP-0274,Velasco-Murillo,Sur,80
+EMP-0275,"Rincón, Sánchez and Montoya",Sur,80
+EMP-0276,Quintero-Castellanos,Sur,80
+EMP-0277,Cárdenas-Ruiz,Oriente,80
+EMP-0278,Puentes and Sons,Norte,80
+EMP-0279,"Flórez, Ordóñez and Peña",Norte,80
+EMP-0280,Sarmiento-Rueda,Centro,40
+EMP-0281,Flórez-Vergara,Sur,120
+EMP-0282,"Puentes, Zapata and Gómez",Oriente,60
+EMP-0283,"Paz, Quintero and López",Sur,40
+EMP-0284,López-Vallejo,Sur,120
+EMP-0285,Camargo Group,Occidente,80
+EMP-0286,"Manrique, García and Ocampo",Norte,40
+EMP-0287,Quintero-Aguirre,Sur,40
+EMP-0288,"García, Valencia and Gil",Sur,40
+EMP-0289,"Rivera, Ruiz and Pinzón",Sur,60
+EMP-0290,Arboleda-Gómez,Occidente,40
+EMP-0291,Moreno Ltd,Centro,80
+EMP-0292,Bolívar-Cano,Occidente,80
+EMP-0293,Mantilla-Ochoa,Centro,120
+EMP-0294,"Arboleda, Marín and Vélez",Sur,80
+EMP-0295,Gómez Inc,Sur,80
+EMP-0296,Mosquera-Osorio,Occidente,80
+EMP-0297,Contreras PLC,Sur,40
+EMP-0298,"Alzate, Pérez and García",Centro,40
+EMP-0299,Beltrán-Moreno,Norte,80
+EMP-0300,"Sánchez, Restrepo and Muñoz",Centro,40
+EMP-0301,Soto-Maldonado,Occidente,40
+EMP-0302,Galeano-Buitrago,Norte,40
+EMP-0303,García LLC,Occidente,120
+EMP-0304,"Jiménez, Burgos and Barrios",Sur,60
+EMP-0305,Meza-Ramírez,Norte,80
+EMP-0306,Márquez-González,Centro,60
+EMP-0307,Córdoba-Córdoba,Sur,40
+EMP-0308,"Jiménez, Mantilla and Navarro",Centro,60
+EMP-0309,Rodríguez-Leal,Norte,40
+EMP-0310,"Quiroz, Vallejo and Sarmiento",Oriente,120
+EMP-0311,Guevara-Torres,Oriente,40
+EMP-0312,Torres-Díaz,Norte,60
+EMP-0313,Buitrago-Camargo,Centro,120
+EMP-0314,"Duarte, Hernández and López",Centro,80
+EMP-0315,"Jaimes, Álvarez and Mendoza",Oriente,60
+EMP-0316,"Morales, Hernández and Chávez",Oriente,80
+EMP-0317,Cano-Díaz,Oriente,120
+EMP-0318,Mesa LLC,Occidente,60
+EMP-0319,"Sierra, Ortiz and Pérez",Oriente,80
+EMP-0320,Parada-Jiménez,Centro,120
+EMP-0321,Cifuentes-Correa,Norte,80
+EMP-0322,Hernández and Sons,Oriente,60
+EMP-0323,"Vanegas, Puentes and Parada",Occidente,40
+EMP-0324,"Morales, Mercado and Rodríguez",Occidente,40
+EMP-0325,"González, Arias and Zambrano",Centro,120
+EMP-0326,Orozco-Pinto,Centro,80
+EMP-0327,González-Moreno,Norte,60
+EMP-0328,Beltrán PLC,Norte,60
+EMP-0329,Ceballos-Torres,Sur,80
+EMP-0330,Acevedo Group,Sur,80
+EMP-0331,"Suárez, Parra and Hernández",Centro,80
+EMP-0332,Suárez Group,Centro,60
+EMP-0333,López PLC,Occidente,80
+EMP-0334,Giraldo LLC,Sur,60
+EMP-0335,"Núñez, Benavides and Montoya",Occidente,120
+EMP-0336,"Villamizar, Sánchez and Guerrero",Occidente,40
+EMP-0337,Palacio PLC,Centro,40
+EMP-0338,Rico-Castro,Centro,60
+EMP-0339,"Arias, Marín and Quiroga",Occidente,80
+EMP-0340,López-Duque,Oriente,80
+EMP-0341,"Pabón, Franco and Martínez",Centro,60
+EMP-0342,Díaz-González,Oriente,120
+EMP-0343,López-Rojas,Sur,60
+EMP-0344,"Hurtado, Rodríguez and Mesa",Occidente,40
+EMP-0345,Villamil PLC,Centro,40
+EMP-0346,García PLC,Occidente,120
+EMP-0347,Orozco and Sons,Occidente,40
+EMP-0348,Guevara-Angulo,Norte,120
+EMP-0349,"Rodríguez, Andrade and Sánchez",Norte,60
+EMP-0350,Montoya and Sons,Sur,40
+EMP-0351,Durán Inc,Norte,60
+EMP-0352,Rodríguez and Sons,Centro,80
+EMP-0353,"Valencia, Pérez and Martínez",Sur,60
+EMP-0354,"Salazar, González and Martínez",Occidente,120
+EMP-0355,Castaño-Molina,Occidente,80
+EMP-0356,Cárdenas and Sons,Norte,60
+EMP-0357,"Gómez, Páez and Gaviria",Occidente,80
+EMP-0358,"Suárez, Franco and Gómez",Norte,120
+EMP-0359,Sanabria-Osorio,Oriente,60
+EMP-0360,Rincón Group,Occidente,40
+EMP-0361,Maldonado LLC,Occidente,60
+EMP-0362,"Sánchez, Hernández and Trujillo",Centro,120
+EMP-0363,"Caicedo, Valencia and Portilla",Occidente,40
+EMP-0364,"Jiménez, Mora and Osorio",Norte,120
+EMP-0365,"González, Hoyos and Monsalve",Sur,80
+EMP-0366,"Camargo, Rojas and Cárdenas",Sur,80
+EMP-0367,Peña Group,Centro,60
+EMP-0368,Guerrero-López,Norte,120
+EMP-0369,Álvarez-Muñoz,Oriente,40
+EMP-0370,Pacheco Group,Centro,60
+EMP-0371,López Inc,Oriente,60
+EMP-0372,Mejía Ltd,Sur,60
+EMP-0373,"Arias, Hernández and Martínez",Centro,60
+EMP-0374,"Londoño, Camacho and Peña",Occidente,40
+EMP-0375,"Ibarra, Salazar and Ceballos",Norte,40
+EMP-0376,Bolaños PLC,Oriente,40
+EMP-0377,Romero-Escobar,Oriente,80
+EMP-0378,Sánchez Group,Centro,60
+EMP-0379,Sanabria LLC,Centro,80
+EMP-0380,"Morales, Castellanos and Córdoba",Norte,80
+EMP-0381,Meza-Bastidas,Occidente,80
+EMP-0382,"Ávila, Franco and Rodríguez",Occidente,80
+EMP-0383,"Salcedo, Ortiz and Díaz",Centro,80
+EMP-0384,"Castellanos, Cáceres and Romero",Norte,80
+EMP-0385,Polo PLC,Norte,80
+EMP-0386,"Castillo, Sánchez and Barrera",Norte,80
+EMP-0387,López PLC,Occidente,60
+EMP-0388,Rivera Group,Occidente,40
+EMP-0389,Sánchez-Álvarez,Norte,120
+EMP-0390,Castaño-Ospina,Oriente,60
+EMP-0391,Loaiza and Sons,Norte,80
+EMP-0392,Gallego Inc,Centro,40
+EMP-0393,"García, Marín and Salazar",Sur,60
+EMP-0394,"Marín, Castro and Tovar",Oriente,80
+EMP-0395,Herrera Inc,Occidente,80
+EMP-0396,Buitrago-Vega,Norte,80
+EMP-0397,"Soto, Gómez and Medina",Norte,60
+EMP-0398,"Martínez, Ramírez and Garcés",Centro,120
+EMP-0399,Cabrera LLC,Centro,80
+EMP-0400,González-Zapata,Occidente,120
+EMP-0401,Díaz-Rivera,Oriente,80
+EMP-0402,"Torres, Velásquez and Camacho",Centro,80
+EMP-0403,García-Prieto,Occidente,120
+EMP-0404,Mejía Group,Sur,40
+EMP-0405,Prieto PLC,Sur,120
+EMP-0406,Córdoba-Blanco,Sur,120
+EMP-0407,Gutiérrez-Parra,Norte,80
+EMP-0408,Pérez-Erazo,Occidente,80
+EMP-0409,Roa-Villegas,Norte,80
+EMP-0410,Mendoza Inc,Norte,60
+EMP-0411,Mejía Group,Centro,120
+EMP-0412,"García, Polo and Cano",Centro,40
+EMP-0413,Quintero and Sons,Norte,60
+EMP-0414,Palacios Inc,Norte,80
+EMP-0415,"Palacios, Espitia and Romero",Oriente,120
+EMP-0416,"Bustos, Franco and Sánchez",Occidente,60
+EMP-0417,Sánchez and Sons,Norte,60
+EMP-0418,Agudelo Ltd,Centro,40
+EMP-0419,Díaz Ltd,Sur,40
+EMP-0420,Restrepo-Londoño,Occidente,40
+EMP-0421,"Cardona, Salgado and Ospina",Oriente,40
+EMP-0422,"Ospino, Ruiz and Domínguez",Oriente,120
+EMP-0423,Sánchez-García,Sur,120
+EMP-0424,Barrera-Rosero,Sur,120
+EMP-0425,"Martínez, Palacios and Álvarez",Norte,40
+EMP-0426,Gómez-Arias,Occidente,40
+EMP-0427,García-Alvarado,Occidente,60
+EMP-0428,Garzón PLC,Norte,80
+EMP-0429,Restrepo-Cortés,Oriente,60
+EMP-0430,"Triana, Cardona and Arrieta",Norte,60
+EMP-0431,"Díaz, Calderón and Sierra",Oriente,40
+EMP-0432,Cardona LLC,Occidente,80
+EMP-0433,"García, Jaimes and Gómez",Norte,60
+EMP-0434,"Mendoza, Mendoza and Guzmán",Sur,40
+EMP-0435,Morales LLC,Norte,80
+EMP-0436,Parra-Quintero,Sur,120
+EMP-0437,"Martínez, Barrera and Quintero",Occidente,40
+EMP-0438,López-Buitrago,Norte,60
+EMP-0439,Vargas-Melo,Centro,120
+EMP-0440,"Arboleda, Quintero and Murillo",Occidente,80
+EMP-0441,Alarcón LLC,Centro,120
+EMP-0442,"Benavides, Giraldo and Hurtado",Norte,60
+EMP-0443,Álvarez Group,Sur,60
+EMP-0444,"Mercado, Guerra and Camacho",Sur,80
+EMP-0445,"Bolívar, Barreto and López",Oriente,40
+EMP-0446,"Salazar, Morales and Morales",Centro,40
+EMP-0447,Angarita LLC,Occidente,80
+EMP-0448,Ramírez-Anaya,Sur,80
+EMP-0449,García Inc,Centro,40
+EMP-0450,"Fuentes, Palacio and Loaiza",Occidente,80
+EMP-0451,Durán PLC,Occidente,60
+EMP-0452,Hurtado and Sons,Sur,80
+EMP-0453,Díaz Ltd,Norte,120
+EMP-0454,"Montes, Pérez and Mendoza",Sur,40
+EMP-0455,Morales-Pinzón,Sur,120
+EMP-0456,León-Espinosa,Norte,60
+EMP-0457,Moreno-Moreno,Oriente,120
+EMP-0458,Rentería-Ramírez,Occidente,60
+EMP-0459,"Erazo, Bustamante and Restrepo",Norte,60
+EMP-0460,Castaño-Mora,Oriente,120
+EMP-0461,Parada-Ayala,Norte,80
+EMP-0462,"Hernández, Vargas and Bedoya",Oriente,40
+EMP-0463,Cortés-López,Sur,80
+EMP-0464,"Melo, Gutiérrez and Castellanos",Norte,120
+EMP-0465,Cardona-Molina,Occidente,60
+EMP-0466,López-Vallejo,Norte,120
+EMP-0467,Loaiza-Granados,Sur,80
+EMP-0468,Martínez-Sierra,Norte,60
+EMP-0469,Flórez Inc,Occidente,40
+EMP-0470,Torres-Ruiz,Oriente,80
+EMP-0471,Villa Ltd,Occidente,40
+EMP-0472,Mercado-Hernández,Sur,120
+EMP-0473,Alarcón-Ortega,Sur,80
+EMP-0474,Uribe Group,Oriente,60
+EMP-0475,Garzón-Espitia,Oriente,40
+EMP-0476,Muñoz and Sons,Occidente,80
+EMP-0477,"Ballesteros, León and Salazar",Norte,40
+EMP-0478,Moreno-González,Oriente,60
+EMP-0479,Guerrero PLC,Norte,120
+EMP-0480,Martínez-Perea,Centro,120
+EMP-0481,Hurtado-Rodríguez,Occidente,120
+EMP-0482,"Córdoba, Pinzón and Jiménez",Centro,120
+EMP-0483,Garzón and Sons,Oriente,80
+EMP-0484,"Guerrero, Vergara and García",Sur,40
+EMP-0485,Martínez-Silva,Centro,120
+EMP-0486,"Serna, Palacios and Rodríguez",Centro,120
+EMP-0487,Gómez-Giraldo,Sur,120
+EMP-0488,Muñoz-Rodríguez,Oriente,80
+EMP-0489,Herrera Ltd,Oriente,40
+EMP-0490,"Méndez, Fuentes and Galvis",Occidente,80
+EMP-0491,Hernández-Romero,Occidente,60
+EMP-0492,Aguilar-Díaz,Oriente,120
+EMP-0493,"Restrepo, Vélez and Barrera",Oriente,60
+EMP-0494,Martínez Group,Centro,60
+EMP-0495,Jiménez Inc,Sur,40
+EMP-0496,Rivas LLC,Norte,120
+EMP-0497,Molina-Villamil,Centro,120
+EMP-0498,"Ortega, Gómez and Jaimes",Occidente,40
+EMP-0499,Mosquera-Ocampo,Sur,60
+EMP-0500,"Quintero, González and Morales",Norte,60
+EMP-0501,Villamizar-Lara,Oriente,60
+EMP-0502,Herrera-Díaz,Occidente,120
+EMP-0503,"Zapata, Salgado and Delgado",Occidente,40
+EMP-0504,Bonilla Inc,Centro,60
+EMP-0505,Agudelo-Pinto,Sur,40
+EMP-0506,"Jiménez, López and Valencia",Sur,40
+EMP-0507,Suárez-Agudelo,Centro,120
+EMP-0508,Pérez-Marín,Centro,120
+EMP-0509,Gómez-Polo,Centro,40
+EMP-0510,Garzón-Mejía,Occidente,80
+EMP-0511,"Puentes, Erazo and García",Oriente,40
+EMP-0512,"Parra, Molina and Zambrano",Occidente,40
+EMP-0513,Cantillo and Sons,Occidente,60
+EMP-0514,"Buitrago, Mendoza and Hernández",Occidente,40
+EMP-0515,Patiño LLC,Norte,60
+EMP-0516,Flórez-Ospina,Occidente,120
+EMP-0517,"Sánchez, Cardona and Arias",Norte,80
+EMP-0518,Castellanos-Córdoba,Sur,80
+EMP-0519,"Morales, Álvarez and Castro",Sur,60
+EMP-0520,Rodríguez and Sons,Centro,40
+EMP-0521,Delgado-Caro,Norte,40
+EMP-0522,Muñoz LLC,Norte,60
+EMP-0523,"Marín, Orjuela and Gutiérrez",Occidente,40
+EMP-0524,Ramírez-Hernández,Centro,120
+EMP-0525,Cárdenas Ltd,Centro,120
+EMP-0526,Bolívar-Arrieta,Occidente,120
+EMP-0527,Soto-Blanco,Norte,80
+EMP-0528,"Ríos, Galindo and Melo",Occidente,80
+EMP-0529,"Blanco, Bermúdez and Pérez",Occidente,80
+EMP-0530,Palacios-González,Sur,60
+EMP-0531,Mercado and Sons,Norte,80
+EMP-0532,Rodríguez-Cortés,Norte,120
+EMP-0533,Correa-Riascos,Centro,120
+EMP-0534,Ávila Inc,Sur,80
+EMP-0535,Álvarez Ltd,Norte,40
+EMP-0536,"Acosta, Peña and Peña",Sur,80
+EMP-0537,"García, Cardozo and Bedoya",Norte,60
+EMP-0538,Restrepo-Delgado,Sur,80
+EMP-0539,Monsalve PLC,Norte,80
+EMP-0540,"Fernández, Castañeda and Hernández",Oriente,120
+EMP-0541,"Vallejo, Martínez and González",Norte,60
+EMP-0542,Suárez and Sons,Norte,120
+EMP-0543,Betancur-Torres,Norte,120
+EMP-0544,"Lara, Sanabria and Vargas",Occidente,60
+EMP-0545,"Arteaga, Castro and Pineda",Norte,60
+EMP-0546,"Lozano, Sierra and Pérez",Sur,80
+EMP-0547,"Sánchez, Navarro and Camargo",Sur,120
+EMP-0548,"Quintero, Salgado and Gómez",Sur,80
+EMP-0549,García Ltd,Oriente,120
+EMP-0550,"Ortiz, Rojas and Córdoba",Occidente,60
+EMP-0551,"Henao, Zapata and Pineda",Centro,80
+EMP-0552,Bedoya-Suárez,Occidente,60
+EMP-0553,Cifuentes Ltd,Centro,120
+EMP-0554,Jiménez-García,Occidente,60
+EMP-0555,Sánchez Group,Sur,80
+EMP-0556,Restrepo-Herrera,Oriente,40
+EMP-0557,Álvarez Ltd,Occidente,120
+EMP-0558,Ardila-Estrada,Oriente,60
+EMP-0559,Hernández-Arias,Occidente,60
+EMP-0560,"López, Vargas and González",Sur,80
+EMP-0561,Vargas-López,Norte,60
+EMP-0562,Garcés-Alvarado,Sur,120
+EMP-0563,Vargas-Leal,Norte,80
+EMP-0564,Guerra PLC,Occidente,80
+EMP-0565,"Álvarez, Castellanos and Sierra",Centro,40
+EMP-0566,"Correa, Cuéllar and Zapata",Centro,40
+EMP-0567,Garcés PLC,Centro,60
+EMP-0568,Parada-Rojas,Oriente,120
+EMP-0569,Martínez-Castro,Sur,120
+EMP-0570,"Nieto, Hoyos and Correa",Occidente,80
+EMP-0571,"Rodríguez, González and Hernández",Sur,80
+EMP-0572,Padilla-Cabrera,Centro,60
+EMP-0573,Gómez-Martínez,Norte,40
+EMP-0574,"Ramírez, Cortés and García",Norte,40
+EMP-0575,"Cardona, Caicedo and Luna",Centro,60
+EMP-0576,"Duarte, González and Bastidas",Occidente,60
+EMP-0577,Arias-Ospino,Sur,40
+EMP-0578,"Rico, Tovar and Ramírez",Occidente,60
+EMP-0579,"Castillo, Gómez and Gómez",Norte,40
+EMP-0580,"Quintero, Ortega and Cruz",Norte,80
+EMP-0581,"Santos, Hernández and Montenegro",Occidente,120
+EMP-0582,Pérez-Cerón,Norte,80
+EMP-0583,"Benítez, Vega and Palacios",Norte,60
+EMP-0584,"Lozano, Blanco and Suárez",Sur,60
+EMP-0585,Arias Ltd,Occidente,60
+EMP-0586,Puentes PLC,Oriente,40
+EMP-0587,Bautista-Bonilla,Norte,80
+EMP-0588,"Méndez, Hurtado and Ortiz",Occidente,80
+EMP-0589,"Páez, Guevara and Escobar",Occidente,40
+EMP-0590,"Martínez, Ramos and Silva",Occidente,60
+EMP-0591,"Beltrán, Sepúlveda and Sánchez",Occidente,60
+EMP-0592,"Vargas, Córdoba and Bermúdez",Centro,40
+EMP-0593,Rodríguez LLC,Occidente,80
+EMP-0594,Sánchez-Barrios,Centro,80
+EMP-0595,Sierra-León,Occidente,80
+EMP-0596,Arboleda-Galvis,Sur,80
+EMP-0597,Rueda PLC,Oriente,120
+EMP-0598,Londoño Ltd,Oriente,120
+EMP-0599,Silva-Álvarez,Oriente,80
