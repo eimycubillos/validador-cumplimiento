@@ -17,7 +17,7 @@ python src/validar.py --desde 2025-01-01 --hasta 2025-03-31 --umbral-critico 0.7
 ```
 
 ## Resultados
-**329 empresas cumplen (55 %), 129 están en riesgo (22 %) y 142 están en estado crítico (24 %).** El script procesa las 600 empresas en aproximadamente 0,2 segundos y entrega el reporte listo en `reporte_cumplimiento.xlsx`.
+**329 empresas cumplen (55 %), 129 están en riesgo (22 %) y 142 están en estado crítico (24 %).** El script procesa las 600 empresas en aproximadamente 0,2 segundos y entrega el reporte listo en [reporte_cumplimiento.xlsx](reporte_cumplimiento.xlsx).
 
 ![estados](docs/estados.png)
 
